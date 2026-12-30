@@ -10,9 +10,6 @@ function Header() {
         <Link to="/about">About</Link>
         <Link to="/contact">Contact</Link>
       </nav>
-      {/* add straight line under the header and make it full width of the page */}
-      <hr />
-
     </header>
   )
 }
