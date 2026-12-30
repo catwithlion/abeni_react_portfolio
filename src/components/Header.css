@@ -1,5 +1,5 @@
 header {
-  display: flex;                  /* name and links side by side */
+display: flex;                  /* name and links side by side */
   justify-content: space-between; /* push them to opposite ends */
   align-items: center;
 

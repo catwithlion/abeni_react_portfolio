@@ -1,29 +1,48 @@
-body {
-  margin: 0;
-  font-family: Archivo, system-ui, sans-serif;
-  background: #080808;
-  color: #f4f4f5;
-}
 
-:root[data-theme='light'] body {
-  background: #f7f7f8;
-  color: #111113;
+:root {
+  --side: max(20px, calc(8vw - 560px));
 }
 
 .hero {
-  padding: 80px 32px;
+  padding: 56px var(--side);
+  text-align: left;
+  margin-top: 32px;
 }
 
 .hero h1 {
   font-size: clamp(48px, 7.5vw, 104px);
   font-weight: 700;
-  letter-spacing: -0.035em; /* letters slightly closer */
-  line-height: 1.1;         /* tighter lines */
-  max-width: 8ch;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
   margin: 0;
+  color: #55555c;            /* gray words */
+}
+.hero h1 span {
+  display: block;   /* each word gets its own line */
 }
 
-.hero p {
-  color: #a1a1a8;
-  font-size: 18px;
+.hero h1 span.active {
+  color: #f4f4f5;            /* the bright word */
+}
+.hero-description {
+  margin-top: 24px;
+}
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 32px;
+  flex-direction: wrap;
+}
+
+.btn {
+  padding: 12px 20px;
+  border: 1.5px solid currentColor;
+  color: inherit;
+  text-decoration: none;
+}
+
+.btn.solid {
+  background: #cfd2db;
+  border-color: #ced2df;
+  color: #080808;
 }

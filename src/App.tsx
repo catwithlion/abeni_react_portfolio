@@ -9,6 +9,8 @@ function App() {
       <Header />
  <Routes>
         <Route path="/" element={<Home />} />
+        {/* then route from the home page to the project page when the user clicks on the project link in the header */}
+        
       </Routes>
      
           
