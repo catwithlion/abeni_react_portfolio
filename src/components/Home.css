@@ -1,13 +1,29 @@
+body {
+  margin: 0;
+  font-family: Archivo, system-ui, sans-serif;
+  background: #080808;
+  color: #f4f4f5;
+}
+
+:root[data-theme='light'] body {
+  background: #f7f7f8;
+  color: #111113;
+}
+
 .hero {
   padding: 80px 32px;
 }
 
 .hero h1 {
-  font-size: clamp(36px, 8vw, 64px);
-  line-height: 1.1;
+  font-size: clamp(48px, 7.5vw, 104px);
+  font-weight: 700;
+  letter-spacing: -0.035em; /* letters slightly closer */
+  line-height: 1.1;         /* tighter lines */
+  max-width: 8ch;
   margin: 0;
 }
 
-.hero h1 span {
-  display: block;
+.hero p {
+  color: #a1a1a8;
+  font-size: 18px;
 }
