@@ -2,6 +2,7 @@ header {
   display: flex;                  /* name and links side by side */
   justify-content: space-between; /* push them to opposite ends */
   align-items: center;
+
   width: 100vw;
   box-sizing: border-box;
   margin-left: calc(50% - 50vw);
@@ -10,11 +11,26 @@ header {
   color: #f4f4f5;
   border-bottom: 1px solid var(--border);
 }
+.logocontainer {
+  display: flex;
+  align-items: center;
+  size: 24px;
+  gap: 8px;
+  text-decoration: none;
+  color: #f4f4f5;
+}.logocontainer:hover {
+  color: #a1a1a8;
+}
+/* cascade the image in the logo container and make it smaller than the text and circle */
+.logocontainer img {
+  height: 24px;
+  width: 24px;
+  border-radius: 50%;
+}
 
 nav {
   display: flex;
-  gap: 24px;                      /* space between links */
-}
+  gap: 24px;    }                    
 
 nav a {
   color: #a1a1a8;
