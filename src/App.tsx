@@ -10,7 +10,9 @@ function App() {
       <Header />
  <Routes>
         <Route path="/" element={<Home />} />
-        <Route path="/projects" element={<Project />} />
+        <Route path="/projects" element={<Project />} />{/* why do we need projects in the path and project in the component name?
+        what is their diffference?
+        their difference */}
       </Routes>
      
           
