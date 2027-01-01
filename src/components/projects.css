@@ -1,0 +1,66 @@
+.projects {
+  padding: 56px var(--side);   /* --side comes from Home.css */
+}
+
+.projects h2 {
+  margin: 0 0 24px;
+  font-size: 32px;
+  color: #e9e9f8;
+  letter-spacing: -0.035em;
+}
+
+.cards {
+  display: grid;
+      font-weight: bold;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  color : white;
+  gap: 32px;
+}
+
+.preview {
+  aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
+  overflow: hidden;            /* keeps the zoom inside the box */
+  border-radius: 6px;
+  background: hsl(240, 5%, 8%);
+  color: #a1a1a8;
+}
+
+.preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;         /* never stretched or cropped */
+}
+
+.preview > * {
+  transition: transform 0.5s;
+}
+
+.card:hover .preview > * {
+  transform: scale(1.03);
+}
+
+.card h3 {
+  margin: 12px 0 4px;
+}
+
+.card p {
+  margin: 0 0 8px;
+}
+
+.card p,
+.card small {
+  font-weight: 350;
+  font-size: 20px;
+  color: #a1a1a8;
+}
+
+:root[data-theme='light'] .preview {
+  background: #ffffff;
+}
+
+:root[data-theme='light'] .card p,
+:root[data-theme='light'] .card small {
+  color: #55555e;
+}
