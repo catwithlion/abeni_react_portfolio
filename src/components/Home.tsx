@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import './Home.css'
 import Project from './Project.tsx'
+import About from './About.tsx'
 
 function Home() {
   return (
@@ -22,6 +23,7 @@ function Home() {
         </div>
       </section>
       <Project />
+      <About />
     </>
   )
 }

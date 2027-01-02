@@ -27,7 +27,7 @@ function toggleTheme() {
         <Link to="/">Home</Link>
 
         <a href="#projectsId">Projects</a>
-        <Link to="/about">About</Link>
+       <a href="#aboutId">About</a>
         <Link to="/contact">Contact</Link>
       </nav>
     </header>

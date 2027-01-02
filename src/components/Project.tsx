@@ -38,6 +38,7 @@ function Projects() {
           <ProjectCard  {...project} />
         ))}
       </div>
+   
     </section>
   )
 }
