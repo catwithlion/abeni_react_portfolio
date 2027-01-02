@@ -14,9 +14,9 @@ function Home() {
         </h1>
         <div className="hero-description">
           <p>I work across software, AI, system architecture and business modeling.</p>
-        </div>
+        </div> 
         <div className="actions">
-          //since we can't use link tag directly to 
+
           <a href="#projectsId" className="btn solid">See my projects</a>
           <Link to="/contact" className="btn">Contact me</Link>
         </div>

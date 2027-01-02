@@ -17,7 +17,7 @@ function ProjectCard({ title, text, tech, image }: projectCardProps) {
     <article className="card">
       <div className="preview">
         {image ? <img src={image} alt={title} /> : <span>Preview</span>}
-      </div>
+      </div>  
       <h3>{title}</h3>
       <p>{text}</p>
       <small>{tech}</small> 

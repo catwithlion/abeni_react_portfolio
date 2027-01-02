@@ -11,10 +11,22 @@
 
 .cards {
   display: grid;
-      font-weight: bold;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
-  color : white;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  font-weight: bold;
+  color: white;
   gap: 32px;
+}
+
+@media (max-width: 900px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
 }
 
 .preview {
@@ -22,7 +34,7 @@
   display: grid;
   place-items: center;
   overflow: hidden;            /* keeps the zoom inside the box */
-  border-radius: 6px;
+  border-radius: 3px;
   background: hsl(240, 5%, 8%);
   color: #a1a1a8;
 }
