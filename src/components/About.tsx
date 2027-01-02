@@ -1,3 +1,6 @@
+//here I want to add the stylesheet 
+import './About.css'
+
 function About() {
   return (
     <div className="about" id="aboutId"> 

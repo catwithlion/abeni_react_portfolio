@@ -1,0 +1,12 @@
+.about {
+  min-height: 100svh;
+  box-sizing: border-box;
+  padding: 56px var(--side);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+/*the function name is About but the css is calling as about . why ?
+/*because in react the function name is not used as a class name. 
+The class name is defined in the css file and then imported into the component file. In this case, the class name is "about" which is defined in the About.css file and then imported into the About.tsx file.
+
