@@ -25,7 +25,8 @@ function toggleTheme() {
   {light ? 'Dark' : 'Light'}
 </button>
         <Link to="/">Home</Link>
-        <Link to="/projects">Projects</Link>
+
+        <a href="#projectsId">Projects</a>
         <Link to="/about">About</Link>
         <Link to="/contact">Contact</Link>
       </nav>

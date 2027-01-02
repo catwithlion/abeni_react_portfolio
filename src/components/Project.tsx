@@ -3,17 +3,29 @@ import ProjectCard from './ProjectsCard.tsx'
 
 
 
+//okay here comes our part to create reusable components . and better modularity .
+//this projects mustbe changed to component and needto be dynamic . I have created a project card component and imported it here. now we need to create an array of objects that will hold the data for each project and then map through that array to render the ProjectCard component for each project.
 
+//do not hard code this project card yet It has to be ready to be filled with data come from the backend or from a database. so we need to create an array of objects that will hold the data for each project and then map through that array to render the ProjectCard component for each project.
 const projects = [
-  { title: 'Project one', text: 'The problem and what you built.', tech: 'Platform, React' },
-  { title: 'Project two', text: 'The problem and what you built.', tech: 'Business model' },
-  { title: 'Project three', text: 'The problem and what you built.', tech: 'Product design' },
-  { title: 'Project four', text: 'The problem and what you built.', tech: 'AI solution' },
-]
+  {
+    title: 'Portfolio Website',
+    text: 'A responsive portfolio website built with React and TypeScript.',
+    tech: 'React, TypeScript, CSS',
+    image: '/path/to/portfolio-image.jpg'
+  },
+  {
+    title: 'E-commerce Platform',
+    text: 'A full-featured e-commerce platform with payment integration.',
+    tech: 'Node.js, Express, MongoDB',
+    image: '/path/to/ecommerce-image.jpg'
+  }
+  // Add more projects as needed
+];
 
 function Projects() {
   return (
-    <section className="projects">
+    <section className="projects" id="projectsId">
       <h2>Projects</h2>
       <div className="cards">
         {projects.map((project) => (
@@ -22,7 +34,8 @@ function Projects() {
           //  In this case, it is using the project title as the key prop. what does key prop means? 
           // so what is project.title? it is the title of the project object in the projects array. It is used as the key prop for the ProjectCard component to give it a unique identity.
         //it act like id right?we just want to identify each project card . weren't we want to give each cardidentity ?we would't need it ?
-          <ProjectCard key={project.title}  {...project} />
+// where are we showing the project card except we are storing in the container ?   
+          <ProjectCard  {...project} />
         ))}
       </div>
     </section>
